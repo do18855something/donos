@@ -1,0 +1,10 @@
+out/
+*.o
+*.elf
+*.flat
+*.bin
+*.dng
+*.iso
+*.img
+*.ppm
+__pycache__/
